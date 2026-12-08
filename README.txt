@@ -13,6 +13,7 @@ Included:
 - Cursor-controlled 3D laptop tilt.
 - P1 and P2 note placeholders (10 chapters each).
 - Note cards open PDFs in a new browser tab.
+- flowchart/index.html: in-browser flowchart maker (Cambridge-style shapes, PNG/SVG export, saves to the browser automatically).
 
 NOTES FOLDER SETUP
 ==================
